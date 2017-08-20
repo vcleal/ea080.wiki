@@ -1,4 +1,4 @@
-Alguns comandos e procedimentos úteis para agilizar as atividades do laboratório.
+Alguns comandos e procedimentos úteis para agilizar as atividades do laboratório.  
 *Obs.: Considerando a utilização do Linux*
 
 ## VirtualBox
@@ -113,9 +113,4 @@ sshfs mininet@<IP>:/home/mininet ~/mininet
 Para desmontar o sistema de arquivos montado na máquina local:
 ```bash
 fusermount -u ~/mininet
-```
-
-```python
-def myNetwork():
-  print 'sasd'
 ```
