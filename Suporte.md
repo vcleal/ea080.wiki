@@ -28,7 +28,7 @@ Também é possível montar um diretório da máquina virtual na máquina local 
 ###### Pasta Compartilhada
 Para adicionar uma pasta compartilhada permanente e montar automaticamente:
 ```bash
-VBoxManage sharedfolder add "nome da VM" --name "nome escolhido" --hostpath "/path/local --automount"
+vboxmanage sharedfolder add "nome da VM" --name "nome escolhido" --hostpath "/path/local --automount"
 ```
 ###### Inicializar
 Caso não deseje utilizar a interface do VirtualBox, pode-se iniciar a máquina virtual pela linha de comando da máquina local:
@@ -83,6 +83,7 @@ ssh -Y mininet@mininet
 ```
 ###### Acesso sem senha
 Outra facilidade é fazer o acesso sem a necessidade de digitar a senha todo login. Para isso deve-se seguir o seguinte procedimento na máquina local:
+
 - Gerar chave de autenticação (caso não já tenha)
     ```bash
     ssh-keygen
